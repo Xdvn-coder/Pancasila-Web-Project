@@ -1,0 +1,554 @@
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jejak Kepedulian Digital — Pancasila Sila ke-5</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- LOADER -->
+    <div id="loader">
+    <div class="loader-emblem"></div>
+    <div class="loader-text">Memuat Pengalaman Digital...</div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginModal">
+    <div class="modal-card">
+        <div class="modal-logo">🌟</div>
+        <h2>Selamat Datang</h2>
+        <p>Masukkan nama Anda untuk memulai perjalanan refleksi sosial ini.</p>
+        <div class="input-group">
+        <label>NAMA LENGKAP</label>
+        <input type="text" id="loginName" placeholder="Nama Anda..." maxlength="40">
+        </div>
+        <div class="input-group">
+        <label>PERAN / IDENTITAS</label>
+        <input type="text" id="loginRole" placeholder="Mahasiswa / Pelajar / Masyarakat..." maxlength="40">
+        </div>
+        <button class="btn-primary" onclick="doLogin()">Mulai Perjalanan →</button>
+    </div>
+    </div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+    <a href="#home" onclick="closeMobileNav()">Beranda</a>
+    <a href="#fenomena" onclick="closeMobileNav()">Fenomena</a>
+    <a href="#moral" onclick="closeMobileNav()">Nilai Moral</a>
+    <a href="#media" onclick="closeMobileNav()">Interaktif</a>
+    <a href="#kesimpulan" onclick="closeMobileNav()">Kesimpulan</a>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+    <div class="nav-brand">
+        <div class="nav-logo">⚖</div>
+        <div class="nav-title">Jejak Kepedulian</div>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home" class="active">Beranda</a></li>
+        <li><a href="#fenomena">Fenomena</a></li>
+        <li><a href="#moral">Nilai Moral</a></li>
+        <li><a href="#media">Interaktif</a></li>
+        <li><a href="#kesimpulan">Kesimpulan</a></li>
+    </ul>
+    <div id="user-display" style="display:none;">
+        <div class="user-avatar" id="userAvatarNav">?</div>
+        <span id="userNameNav">Pengguna</span>
+    </div>
+    <div class="hamburger" onclick="toggleMobileNav()">
+        <span></span><span></span><span></span>
+    </div>
+    </nav>
+
+    <!-- ==================== HOME ==================== -->
+    <section id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <!-- Heartbeat SVG Line -->
+    <svg class="heartbeat-line" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <polyline id="heartbeatPath" points="0,60 100,60 130,60 160,10 190,110 220,60 250,60 300,60 330,60 360,20 390,100 420,60 470,60 500,60 530,60" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="1500" stroke-dashoffset="1500">
+        <animate attributeName="stroke-dashoffset" from="1500" to="0" dur="3s" fill="freeze"/>
+        </polyline>
+    </svg>
+    <div class="container">
+        <div class="hero-content reveal">
+        <div class="hero-eyebrow">
+            <span class="dot"></span>
+            Pancasila · Sila ke-5 · Era Digital
+        </div>
+        <h1 class="hero-title">
+            Jejak<br>
+            <span class="highlight">Kepedulian</span><br>
+            Digital
+        </h1>
+        <p class="hero-sub">Melihat kembali arti keadilan sosial di era teknologi — ketika layar memisahkan kita dari kemanusiaan yang sesungguhnya.</p>
+        <div class="hero-cta-row">
+            <a href="#fenomena" class="btn-cta btn-cta-primary">🔍 Jelajahi Fenomena</a>
+            <a href="#media" class="btn-cta btn-cta-outline">⚡ Coba Simulator</a>
+        </div>
+        <div class="sila-card reveal">
+            <div class="sila-number">Pancasila · Sila Kelima</div>
+            <div class="sila-text">⚖️ "Keadilan Sosial bagi Seluruh Rakyat Indonesia"</div>
+            <div class="sila-desc">Sebuah prinsip yang tidak hanya mengatur relasi negara dan warga, tetapi juga membentuk tanggung jawab moral setiap individu terhadap sesama — termasuk di ruang digital.</div>
+            <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-num">70%</div>
+                <div class="stat-label">Pengguna internet Indonesia rentan kesenjangan digital</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">1 dari 3</div>
+                <div class="stat-label">Warga merasa empati sosial menurun di media sosial</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Dampak moral tanpa batas dari setiap tindakan digital</div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==================== FENOMENA ==================== -->
+    <section id="fenomena">
+    <div class="container">
+        <div class="section-label reveal">Realita Sosial</div>
+        <h2 class="reveal">Fenomena yang<br>Menggerus <span style="color:var(--gold)">Keadilan</span></h2>
+        <p class="reveal" style="max-width:600px; margin-top:1rem;">Ketidakadilan sosial tidak selalu lahir dari tindakan kriminal. Ia bisa hadir lewat kebiasaan digital yang tampak biasa namun melukai nilai kemanusiaan.</p>
+
+        <div class="phenomena-grid">
+
+        <div class="pheno-card red reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">💰</span>
+            <h3>Kesenjangan Ekonomi Digital</h3>
+            <p>Akses teknologi yang tidak merata menciptakan dua kelas: mereka yang terhubung dan mereka yang tertinggal di balik layar.</p>
+            <div class="pheno-tag">⚠ Bertentangan dengan Sila ke-5</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Platform digital yang hanya terjangkau kalangan atas; peluang kerja remote yang mengecualikan warga tanpa akses internet; gig economy yang tak memberikan jaminan sosial.</p>
+            <div class="vs-sila">🔸 Bertentangan dengan: Keadilan sosial, pemerataan kesejahteraan, dan semangat gotong royong nasional.</div>
+            </div>
+        </div>
+
+        <div class="pheno-card orange reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">💎</span>
+            <h3>Budaya Pamer Kekayaan Digital</h3>
+            <p>Ketika media sosial menjadi panggung flexing — menampilkan kemewahan di hadapan jutaan orang yang sedang berjuang.</p>
+            <div class="pheno-tag">⚠ Hilangnya Empati Sosial</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Unggahan kekayaan berlebihan tanpa konteks sosial; konten kemewahan yang direkayasa untuk validasi; penggunaan simbol status sebagai alat superioritas.</p>
+            <div class="vs-sila">🔸 Nilai yang hilang: Sikap sederhana, kesadaran sosial, dan rasa empati terhadap kesulitan orang lain.</div>
+            </div>
+        </div>
+
+        <div class="pheno-card yellow reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">🧊</span>
+            <h3>Individualisme & Echo Chamber</h3>
+            <p>Algoritma digital membentuk gelembung sosial — kita hanya melihat apa yang kita mau lihat, melupakan keberagaman realita.</p>
+            <div class="pheno-tag">⚠ Terkikisnya Gotong Royong</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Mute/block terhadap pendapat berbeda; algoritma yang memperkuat bias; komunitas online yang tertutup dan eksklusif.</p>
+            <div class="vs-sila">🔸 Nilai yang terancam: Persatuan, musyawarah, dan kepedulian terhadap komunitas yang lebih luas.</div>
+            </div>
+        </div>
+
+        <div class="pheno-card purple reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">😶</span>
+            <h3>Hilangnya Empati Digital</h3>
+            <p>Di balik layar, kita lebih mudah memberi komentar kejam, bersikap acuh, dan tidak peduli pada penderitaan orang nyata.</p>
+            <div class="pheno-tag">⚠ Dehumanisasi Digital</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Bystander effect di media sosial; viral konten duka sebagai hiburan; komentar meremehkan tanpa empati; scrolling tanpa tindakan nyata.</p>
+            <div class="vs-sila">🔸 Bertentangan dengan: Kemanusiaan yang adil dan beradab, serta tanggung jawab sosial antar sesama.</div>
+            </div>
+        </div>
+
+        <div class="pheno-card teal reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">📡</span>
+            <h3>Konten Tidak Peduli Sosial</h3>
+            <p>Konten hiburan yang mengabaikan realita sosial — merayakan ketimpangan tanpa rasa tanggung jawab terhadap dampaknya.</p>
+            <div class="pheno-tag">⚠ Normalisasi Ketimpangan</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Konten entertainment yang mengeksploitasi kemiskinan; challenge viral yang mengolok kelemahan orang; monetisasi duka dan kemalangan.</p>
+            <div class="vs-sila">🔸 Nilai yang dilanggar: Keadilan dalam perlakuan terhadap sesama, martabat manusia, dan tanggung jawab sosial kreator.</div>
+            </div>
+        </div>
+
+        <div class="pheno-card crimson reveal" onclick="togglePheno(this)">
+            <span class="pheno-icon">🏛️</span>
+            <h3>Korupsi: Pengkhianatan Keadilan</h3>
+            <p>Korupsi adalah bukti paling nyata rusaknya nilai keadilan — saat kepercayaan publik dikorbankan demi kepentingan pribadi.</p>
+            <div class="pheno-tag">⚠ Pelanggaran Tertinggi Sila ke-5</div>
+            <div class="pheno-detail">
+            <p><strong style="color:var(--ivory)">Contoh perilaku digital:</strong> Penyalahgunaan dana digital publik; manipulasi tender teknologi pemerintah; korupsi data dan informasi yang merugikan rakyat.</p>
+            <div class="vs-sila">🔸 Bertentangan langsung dengan: Keadilan sosial, amanah publik, hak rakyat, dan seluruh nilai Pancasila secara fundamental.</div>
+            </div>
+        </div>
+
+        </div><!-- end phenomena-grid -->
+
+        <!-- TIMELINE -->
+        <div style="margin-top:5rem;">
+        <div class="section-label reveal">Eskalasi Waktu</div>
+        <h3 class="reveal" style="margin-bottom:0.5rem;">Perjalanan Krisis<br>Kepedulian Sosial</h3>
+        </div>
+
+        <div class="timeline reveal">
+        <div class="tl-item">
+            <div class="tl-card tl-left">
+            <div class="tl-year">FASE AWAL</div>
+            <h4>Internet Sebagai Harapan</h4>
+            <p>Teknologi diimpikan sebagai alat pemerataan akses dan kesempatan bagi seluruh lapisan masyarakat.</p>
+            </div>
+            <div class="tl-dot">🌱</div>
+            <div class="tl-card tl-right" style="opacity:0;pointer-events:none;"></div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-card tl-left" style="opacity:0;pointer-events:none;"></div>
+            <div class="tl-dot">📱</div>
+            <div class="tl-card tl-right">
+            <div class="tl-year">MEDIA SOSIAL MELEDAK</div>
+            <h4>Panggung Identitas Digital</h4>
+            <p>Media sosial berkembang menjadi ruang presentasi diri — validasi sosial menjadi komoditas baru.</p>
+            </div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-card tl-left">
+            <div class="tl-year">ERA KONTEN</div>
+            <h4>Algoritma Menguasai Realita</h4>
+            <p>Algoritma memperkuat segregasi sosial, menciptakan kelas digital baru yang tak kasat mata namun nyata dampaknya.</p>
+            </div>
+            <div class="tl-dot">⚡</div>
+            <div class="tl-card tl-right" style="opacity:0;pointer-events:none;"></div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-card tl-left" style="opacity:0;pointer-events:none;"></div>
+            <div class="tl-dot">⚠️</div>
+            <div class="tl-card tl-right">
+            <div class="tl-year">KRISIS EMPATI</div>
+            <h4>Layar Menggantikan Hati Nurani</h4>
+            <p>Interaksi digital mengurangi rasa tanggung jawab sosial. Kepedulian tergantikan oleh like dan scroll.</p>
+            </div>
+        </div>
+        <div class="tl-item">
+            <div class="tl-card tl-left">
+            <div class="tl-year">TITIK KRITIS</div>
+            <h4>Keadilan Sosial di Persimpangan</h4>
+            <p>Kita kini berdiri di persimpangan: apakah teknologi akan menjadi alat keadilan atau alat ketimpangan?</p>
+            </div>
+            <div class="tl-dot">🔑</div>
+            <div class="tl-card tl-right" style="opacity:0;pointer-events:none;"></div>
+        </div>
+        </div>
+
+        <!-- IMPACT FLOW -->
+        <div style="margin-top:4rem;">
+        <div class="section-label reveal">Rantai Konsekuensi</div>
+        <h3 class="reveal" style="margin-bottom:0.5rem;">Fenomena → Dampak → Solusi</h3>
+        </div>
+        <div class="impact-flow reveal">
+        <div class="impact-node">
+            <span class="impact-icon">😤</span>
+            <h4>Fenomena</h4>
+            <p>Pamer, individualisme, apatisme digital</p>
+        </div>
+        <div class="impact-arrow">→</div>
+        <div class="impact-node center">
+            <span class="impact-icon">💔</span>
+            <h4>Dampak Sosial</h4>
+            <p>Menurunnya empati, kesenjangan melebar, gotong royong pudar, konflik digital</p>
+        </div>
+        <div class="impact-arrow">→</div>
+        <div class="impact-node solution">
+            <span class="impact-icon">🌟</span>
+            <h4>Solusi Pancasila</h4>
+            <p>Keadilan, empati digital, tanggung jawab sosial, gotong royong</p>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==================== NILAI MORAL ==================== -->
+    <section id="moral">
+    <div class="container">
+        <div class="section-label reveal">Kompas Kehidupan</div>
+        <h2 class="reveal">Digital <span style="color:var(--gold)">Moral</span> Compass</h2>
+        <p class="reveal" style="max-width:580px;margin-top:1rem;">Sentuh setiap titik kompas untuk memahami nilai-nilai moral yang seharusnya memandu perilaku kita di era digital.</p>
+
+        <div class="compass-container reveal">
+        <div class="compass-wrap">
+            <div class="compass-outer">
+            <div class="compass-inner">
+                <button class="compass-center-btn" onclick="compassActivate('center')">
+                <span>🧭</span>
+                <span>Sentuh</span>
+                </button>
+            </div>
+            </div>
+            <!-- Compass Points -->
+            <div class="compass-points">
+            <div class="compass-pt top" onclick="compassActivate('kejujuran')">
+                <span>💡</span><span>Jujur</span>
+            </div>
+            <div class="compass-pt right" onclick="compassActivate('kepedulian')">
+                <span>❤️</span><span>Peduli</span>
+            </div>
+            <div class="compass-pt bottom" onclick="compassActivate('kesetaraan')">
+                <span>⚖️</span><span>Setara</span>
+            </div>
+            <div class="compass-pt left" onclick="compassActivate('tanggung')">
+                <span>🤝</span><span>Jawab</span>
+            </div>
+            <div class="compass-pt top-right" onclick="compassActivate('gotong')">
+                <span>🌏</span><span>Gotong</span>
+            </div>
+            </div>
+        </div>
+
+        <div class="compass-detail" id="compassDetail">
+            <h3>🧭 Digital Moral Compass</h3>
+            <p>Sentuh salah satu titik kompas di atas untuk menjelajahi nilai-nilai moral yang menjadi fondasi keadilan sosial dalam kehidupan digital kita.</p>
+            <p style="margin-top:0.75rem;font-size:0.85rem;color:var(--text-muted)">Setiap nilai terhubung langsung dengan Sila ke-5 Pancasila dan tanggung jawab kita sebagai warga digital.</p>
+        </div>
+        </div>
+
+        <!-- ETHICAL CARDS -->
+        <div style="margin-top:4rem;">
+        <div class="section-label reveal">Panduan Bertindak</div>
+        <h3 class="reveal">Sikap yang Seharusnya <span style="color:var(--emerald)">Kita Ambil</span></h3>
+        </div>
+        <div class="ethical-grid">
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">📱</div>
+            <h4>Bijak Bermedia Sosial</h4>
+            <p>Gunakan platform digital untuk menyebarkan kebaikan, informasi bermanfaat, dan empati — bukan sekadar validasi diri.</p>
+        </div>
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">👁️</div>
+            <h4>Melampaui Penilaian Materi</h4>
+            <p>Nilai seseorang dari karakter dan kontribusi sosialnya, bukan dari kekayaan, gaya hidup, atau simbol status digital.</p>
+        </div>
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">💞</div>
+            <h4>Meningkatkan Empati Digital</h4>
+            <p>Sadari bahwa di balik setiap akun ada manusia nyata dengan perasaan, keterbatasan, dan kebutuhan yang riil.</p>
+        </div>
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">🔊</div>
+            <h4>Suarakan Keadilan Sosial</h4>
+            <p>Gunakan privilese digital yang dimiliki untuk memperkuat suara kelompok yang terpinggirkan, bukan mempertebal tembok pemisah.</p>
+        </div>
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">🛡️</div>
+            <h4>Hindari Perilaku Merugikan</h4>
+            <p>Setiap unggahan, komentar, dan tindakan digital memiliki konsekuensi moral nyata — tidak ada tindakan yang benar-benar anonim dari aspek etika.</p>
+        </div>
+        <div class="ethical-card reveal">
+            <div class="ethical-icon-wrap">🤲</div>
+            <h4>Junjung Gotong Royong Digital</h4>
+            <p>Kolaborasi, berbagi sumber daya pengetahuan, dan saling menguatkan komunitas adalah wujud modern dari nilai gotong royong Pancasila.</p>
+        </div>
+        </div>
+
+        <!-- SILA CHAIN -->
+        <div style="margin-top:4rem;">
+        <div class="section-label reveal">Rantai Nilai</div>
+        <h3 class="reveal">Hubungan Nilai <span style="color:var(--gold)">Keadilan Sosial</span></h3>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;margin-top:2rem;" class="reveal">
+        <div style="background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.3);border-radius:100px;padding:0.6rem 1.25rem;font-size:0.9rem;font-weight:700;color:var(--gold);">⚖️ Sila ke-5</div>
+        <span style="color:var(--text-muted);font-size:1.2rem;">→</span>
+        <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:0.6rem 1.25rem;font-size:0.9rem;">🏛️ Keadilan</div>
+        <span style="color:var(--text-muted);font-size:1.2rem;">→</span>
+        <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:0.6rem 1.25rem;font-size:0.9rem;">💞 Empati</div>
+        <span style="color:var(--text-muted);font-size:1.2rem;">→</span>
+        <div style="background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:0.6rem 1.25rem;font-size:0.9rem;">🤝 Tanggung Jawab</div>
+        <span style="color:var(--text-muted);font-size:1.2rem;">→</span>
+        <div style="background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.3);border-radius:100px;padding:0.6rem 1.25rem;font-size:0.9rem;font-weight:700;color:var(--emerald);">🌍 Masyarakat Adil</div>
+        </div>
+
+    </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==================== MEDIA INTERAKTIF ==================== -->
+    <section id="media">
+    <div class="container">
+        <div class="section-label reveal">Pengalaman Interaktif</div>
+        <h2 class="reveal">Social Impact<br><span style="color:var(--gold)">Simulator</span></h2>
+        <p class="reveal" style="max-width:580px;margin-top:1rem;">Hadapi situasi sosial digital nyata. Setiap pilihan yang Anda buat akan dievaluasi dari perspektif nilai moral, empati, dan keadilan Pancasila.</p>
+
+        <!-- SIMULATOR -->
+        <div class="simulator reveal">
+        <div class="sim-progress" id="simProgress">
+            <div class="sim-prog-dot active"></div>
+            <div class="sim-prog-dot"></div>
+            <div class="sim-prog-dot"></div>
+            <div class="sim-prog-dot"></div>
+        </div>
+
+        <div id="simContent">
+            <!-- injected by JS -->
+        </div>
+
+        <div class="sim-result" id="simResult">
+            <div style="font-size:2.5rem;margin-bottom:0.75rem;" id="resultEmoji">🌟</div>
+            <h3 id="resultTitle" style="margin-bottom:0.5rem;">Analisis Moral Impact</h3>
+            <p id="resultDesc" style="font-size:0.9rem;margin-bottom:1.5rem;"></p>
+            <div class="scores-row">
+            <div class="score-badge">
+                <div class="score-ring empathy" id="scoreEmpathy">-</div>
+                <div class="score-label">Empati</div>
+            </div>
+            <div class="score-badge">
+                <div class="score-ring justice" id="scoreJustice">-</div>
+                <div class="score-label">Keadilan</div>
+            </div>
+            <div class="score-badge">
+                <div class="score-ring impact" id="scoreImpact">-</div>
+                <div class="score-label">Dampak</div>
+            </div>
+            </div>
+            <div class="moral-score-total" id="totalScore">-</div>
+            <div id="totalLabel" style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.5rem;"></div>
+            <div style="background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.2);border-radius:12px;padding:1rem;font-size:0.88rem;text-align:left;" id="resultSuggestion"></div>
+            <div class="sim-nav" style="margin-top:1.5rem;">
+            <button class="btn-cta btn-cta-primary" onclick="nextScenario()" id="btnNextSim">Skenario Berikutnya →</button>
+            <button class="btn-cta btn-cta-outline" onclick="resetSim()">Ulang Simulator</button>
+            </div>
+        </div>
+        </div>
+
+        <!-- AI MORAL ADVISOR -->
+        <div style="margin-top:3rem;">
+        <div class="section-label reveal">Konsultan Etika</div>
+        <h3 class="reveal">AI Moral <span style="color:var(--emerald)">Advisor</span></h3>
+        </div>
+        <div class="ai-advisor reveal">
+        <div class="ai-header">
+            <div class="ai-avatar">🤖</div>
+            <div>
+            <h3>Penasihat Moral Pancasila</h3>
+            <div class="ai-status">
+                <div class="ai-dot"></div>
+                <p style="font-size:0.8rem;color:var(--text-muted);">Aktif · Siap membantu refleksi etika Anda</p>
+            </div>
+            </div>
+        </div>
+        <p style="font-size:0.88rem;margin-bottom:1.5rem;">Ceritakan tindakan atau rencana Anda. Advisor akan mengevaluasinya dari perspektif nilai moral Pancasila dan memberikan saran yang bijak.</p>
+        <div class="ai-input-row">
+            <input class="ai-input" id="aiInput" type="text" placeholder='Contoh: "Aku ingin memamerkan barang mahal di Instagram..."' maxlength="200">
+            <button class="btn-ai" onclick="runAiAdvisor()">Analisis →</button>
+        </div>
+        <div class="ai-response" id="aiResponse">
+            <div class="ai-response-header">
+            <span class="ai-resp-icon">🔍</span>
+            <span class="ai-resp-title">HASIL EVALUASI MORAL</span>
+            </div>
+            <div class="ai-verdict" id="aiVerdict"></div>
+            <div class="ai-resp-detail" id="aiDetail"></div>
+            <div class="ai-saran" id="aiSaran"></div>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ==================== KESIMPULAN ==================== -->
+    <section id="kesimpulan">
+    <div class="container">
+        <div class="section-label reveal">Renungan Akhir</div>
+        <h2 class="reveal">Saatnya <span style="color:var(--gold)">Bertindak</span></h2>
+
+        <div class="closing-msg reveal">
+        <p class="big-quote">
+            "Pancasila bukan sekadar hafalan lima sila — ia adalah <em>cara hidup</em> yang menuntut keberanian untuk adil, peduli, dan bertanggung jawab,
+            <em>terutama di dunia yang makin mudah untuk acuh.</em>"
+        </p>
+        <p>Keadilan sosial dimulai dari pilihan-pilihan kecil setiap hari: apa yang kita bagikan, bagaimana kita berkomentar, kepada siapa kita memberi perhatian, dan nilai apa yang kita pertahankan ketika tidak ada yang melihat.</p>
+        </div>
+
+        <!-- PILLARS -->
+        <div class="pillar-grid">
+        <div class="pillar-card reveal">
+            <span class="pillar-icon">🌱</span>
+            <h4>Tanam Empati</h4>
+            <p>Setiap interaksi digital adalah kesempatan menanam benih empati dan kepedulian sosial.</p>
+        </div>
+        <div class="pillar-card reveal">
+            <span class="pillar-icon">⚖️</span>
+            <h4>Jaga Keadilan</h4>
+            <p>Suarakan keadilan bahkan ketika tidak menguntungkan dirimu sendiri.</p>
+        </div>
+        <div class="pillar-card reveal">
+            <span class="pillar-icon">🤝</span>
+            <h4>Gotong Royong Digital</h4>
+            <p>Gunakan privilese digitalmu untuk mengangkat mereka yang tertinggal.</p>
+        </div>
+        <div class="pillar-card reveal">
+            <span class="pillar-icon">💡</span>
+            <h4>Jujur & Berintegritas</h4>
+            <p>Nilai moral tidak bergantung pada ada tidaknya sanksi hukum.</p>
+        </div>
+        </div>
+
+        <!-- FUTURE PROMISE -->
+        <div style="margin-top:4rem;">
+        <div class="section-label reveal">Komitmen Nyata</div>
+        <h3 class="reveal">Future <span style="color:var(--gold)">Promise</span></h3>
+        </div>
+        <div class="promise-box reveal">
+        <div class="promise-header">
+            <div class="promise-icon">📜</div>
+            <div>
+            <h3>Janji Digital Saya</h3>
+            <p style="font-size:0.88rem;">Tuliskan satu komitmen nyata yang akan Anda jaga dalam kehidupan digital Anda.</p>
+            </div>
+        </div>
+        <div class="promise-prefix">🌟 Saya berkomitmen...</div>
+        <textarea class="promise-text-input" id="promiseInput" placeholder="...untuk selalu menggunakan media sosial dengan penuh tanggung jawab, menjaga empati, dan berkontribusi pada keadilan sosial di lingkungan digital saya."></textarea>
+        <button class="btn-primary" onclick="savePromise()" style="width:auto;padding:0.85rem 2rem;">Simpan Janji Saya 🌟</button>
+
+        <div class="saved-promises" id="savedPromisesBox">
+            <h4 style="margin-bottom:1rem;font-size:0.95rem;color:var(--emerald);">✅ Janji yang Telah Tersimpan:</h4>
+            <div id="savedPromisesList"></div>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+    <div style="margin-bottom:0.75rem;font-size:1.5rem;">⚖️ 🇮🇩 🌟</div>
+    <div>Dibuat oleh Muhammad Davan Esfandiar</div>
+    <div>Teknik Rekayasa Perangkat Lunak</div>
+    <div>Politeknik Negeri Medan</div>
+    <p style="color :  var(--gold); font-size: 0.82rem;margin-top:0.5rem;">Keadilan Sosial bagi Seluruh Rakyat Indonesia</p>
+    <div>Pancasila Sila ke-5 · Nilai Moral, Etika & Kemanusiaan di Era Digital</div>
+    </footer>
+
+    <!-- NOTIFICATION -->
+    <div class="notif" id="globalNotif">
+    <span class="notif-icon" id="notifIcon">✅</span>
+    <div class="notif-text">
+        <div class="notif-title" id="notifTitle">Berhasil</div>
+        <div class="notif-sub" id="notifSub">Aksi Anda telah tersimpan</div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+    </html>
